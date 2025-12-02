@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Landing Page</title>
+
+    <style>
+        /* ======== RESET ======== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* ======== HEADER ======== */
+        header {
+            background: #4A47FF;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        header nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* ======== HERO ======== */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #4A47FF, #6A67FF);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            background: white;
+            color: #4A47FF;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background: #ddd;
+        }
+
+        /* ======== SEÇÃO DE BENEFÍCIOS ======== */
+        .benefits {
+            display: flex;
+            justify-content: space-around;
+            padding: 60px 30px;
+        }
+
+        .benefit {
+            background: white;
+            padding: 30px;
+            width: 30%;
+            border-radius: 8px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .benefit h3 {
+            margin-bottom: 15px;
+            color: #4A47FF;
+        }
+
+        /* ======== FORMULÁRIO ======== */
+        .form-section {
+            background: #fff;
+            padding: 60px 25px;
+            text-align: center;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button.submit {
+            background: #4A47FF;
+            color: white;
+            width: 100%;
+            font-size: 18px;
+            padding: 15px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* ======== FOOTER ======== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #4A47FF;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* ======== RESPONSIVIDADE ======== */
+        @media (max-width: 768px) {
+            .benefits {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .benefit {
+                width: 80%;
+                margin-bottom: 20px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Minha Empresa</h1>
+    <nav>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#contato">Contato</a>
+        <a href="#form">Assinar</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Sua Solução Começa Aqui</h2>
+    <p>Transforme suas ideias em realidade com nossa plataforma exclusiva.</p>
+    <button>Começar Agora</button>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="benefits" id="beneficios">
+    <div class="benefit">
+        <h3>🚀 Rápido</h3>
+        <p>Processos otimizados e eficientes.</p>
+    </div>
+
+    <div class="benefit">
+        <h3>🔒 Seguro</h3>
+        <p>Proteção total para os seus dados.</p>
+    </div>
+
+    <div class="benefit">
+        <h3>💡 Inteligente</h3>
+        <p>Tecnologia avançada ao seu alcance.</p>
+    </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section class="form-section" id="form">
+    <h2>Cadastre-se Agora</h2>
+    <p>Receba novidades e ofertas exclusivas.</p>
+
+    <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <button class="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Minha Empresa — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
